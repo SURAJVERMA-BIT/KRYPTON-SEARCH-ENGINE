@@ -14,7 +14,7 @@ Index Limit:    1 GB (Experimental Frame)
 
 The search industry is a $200 billion annual machine. Teams of thousands. Decades of refinement. Petabytes of infrastructure. 
 
-**Krypton was built in 20 minutes.**
+**Krypton was built in 20 minutes using Advanced AI Tools.**
 
 This is not hyperbole. This document describes a fully functional, privacy-first, locally-indexed search engine created by a single 20-year-old developer in the time it takes most engineers to configure a development environment. It represents a fundamental rupture in the assumptions of what is possible for a solo builder.
 
